@@ -35,7 +35,7 @@ When you change **any** data for the local player, **all** of their PlayerData i
 | -------- | -------- | -------- |
 | OnPlayerDataUpdated | VRCPlayerApi player, PlayerData.Info[] infos | Triggered at the end of the frame if the PlayerData of any player has changed or been received.<br/>Provides the VRCPlayerApi of the player associated with that data, along with an array of information on all the keys in that data. The information in the array includes both the keys used for the data and the state of that data, such as whether it was changed, added, or unchanged. |
 | [OnPlayerRestored](/worlds/udon/graph/event-nodes#onplayerrestored) | VRCPlayerApi player | Triggered after a VRChat player's persistent data has been loaded. |
-| [OnPersistenceUsageUpdated](/worlds/udon/graph/event-nodes#onpersistenceusageupdated) | VRCPlayerApi player | Triggered when a VRChat player's persistence usage has been updated. |
+| [OnPersistenceUsageUpdated](/worlds/udon/graph/event-nodes#onpersistenceusageupdated) | | Triggered when a VRChat player's persistence usage has been updated. |
 | [OnPlayerDataStorageExceeded](/worlds/udon/graph/event-nodes#onplayerdatastorageexceeded) | VRCPlayerApi player | Triggered when a VRChat player's Player Data usage has exceeded allowed storage limits. |
 | [OnPlayerDataStorageWarning](/worlds/udon/graph/event-nodes#onplayerdatastoragewarning) | VRCPlayerApi player | Triggered when a VRChat player's Player Data usage is nearing allowed storage limits. |
 

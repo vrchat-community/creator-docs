@@ -61,7 +61,7 @@ The following events are related to PlayerObjects:
 | Event | Output | Notes |
 | -------- | -------- | -------- |
 | [OnPlayerRestored](/worlds/udon/graph/event-nodes#onplayerrestored) | VRCPlayerApi player | Triggered after all of a VRChat player's persistent data has been loaded. |
-| [OnPersistenceUsageUpdated](/worlds/udon/graph/event-nodes#onpersistenceusageupdated) | VRCPlayerApi player | Triggered when a VRChat player's persistence usage has been updated. |
+| [OnPersistenceUsageUpdated](/worlds/udon/graph/event-nodes#onpersistenceusageupdated) | | Triggered when a VRChat player's persistence usage has been updated. |
 | [OnPlayerObjectStorageExceeded](/worlds/udon/graph/event-nodes#onplayerobjectstorageexceeded) | VRCPlayerApi player | Triggered when a VRChat player's Player Object usage has exceeded allowed storage limits. |
 | [OnPlayerObjectStorageWarning](/worlds/udon/graph/event-nodes#onplayerobjectstoragewarning) | VRCPlayerApi player | Triggered when a VRChat player's Player Object usage is nearing allowed storage limits. |
 

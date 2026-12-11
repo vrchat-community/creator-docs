@@ -69,7 +69,8 @@ The guidelines rules are subject to change as VRChat continues to explore new im
 	1. If your listing contains two different avatars, it must cost at least 1,200<ThemedCreditIcon/> (600<ThemedCreditIcon/> × 2).
 	2. If your listing contains two variants of the same avatar, i.e. different colors or outfits, it must cost at least 600<ThemedCreditIcon/>.
 	3. If your listing contains a single avatar, it must cost at least 600<ThemedCreditIcon/>.
-6. Your avatar must follow the avatar content guidelines below.
+6. Your avatar must not be created by generative AI.
+7. Your avatar must follow the avatar content guidelines below.
 	1. If your listing contains avatar products and Udon products, ensure that the Udon product is also consistent with the content guidelines below.
 
 :::info

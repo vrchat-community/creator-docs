@@ -3,7 +3,7 @@ A network ID is the identifier that is used to determine which object is which w
 
 Network IDs are the link between those different versions, to make sure that everybody is seeing the same thing and that the data is being transmitted to the correct objects.
 
-To be more specific, a network ID is simply a number assigned to a GameObject. For example, let's assume you have a beach ball with the ID 1 and an ice cream cone with the ID 2. If these get mixed up, then you may try to kick around a beach ball while somebody else sees you kicking around an ice cream!
+To be more specific, a network ID is simply a number assigned to a GameObject. The SDK assigns network IDs from 10 to 99,999. For example, let's assume you have a beach ball with the ID 1 and an ice cream cone with the ID 2. If these get mixed up, then you may try to kick around a beach ball while somebody else sees you kicking around an ice cream!
 
 To deal with these potential issues and to make sure that your different scenes are in sync, we have created a network ID utility.
 
@@ -55,3 +55,11 @@ Here's another example where an object says it has the network ID of 20, but the
 This, and many other odd situations, can only happen if the scene has existing network IDs before you tried to import a new file on top. If you are copying IDs between scenes, then most likely you will want to clear IDs before importing so that you don't get this issue. However, these options do exist in case you need to do something very specific like attempt to repair a scene without breaking some existing network IDs.
 
 If you need to resolve these conflicts, you can choose to either click the Ignore All button which will not touch the scene at all, or you can hand-pick which one gets the ID. When you click the “Select” button that will resolve the conflict by applying the ID to the object that you have selected. This can resolve one or more conflicts, so don't be surprised if many conflicts disappear when you resolve just one.
+
+### Network Components Changed
+
+The utility shows a **Network Components Changed** conflict when the networked components on an object no longer match the components that were saved when the object received its network ID. For example, you may have added or removed an Udon Behaviour on the object after its ID was assigned.
+
+![The Network ID Utility shows a "Network Components Changed" conflict for an object. The "Descriptor" row lists an UdonBehaviour, and the "Loaded" row is empty.](/img/worlds/network-id-utility-components-changed.png)
+
+The conflict lists the saved components ("Descriptor") and the components currently on the object ("Loaded"). Click **Select** next to the "Loaded" entry to update the saved list to match the object.

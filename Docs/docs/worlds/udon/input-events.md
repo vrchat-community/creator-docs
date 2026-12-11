@@ -20,7 +20,7 @@ Left-Click on Desktop, typically a grip button on VR controllers.
 Right-Click on Desktop, press grip button on Vive Wands and some Windows Mixed Reality Controllers, release grip button on others.
 
 ## Axis Events
-Axis events have a **float** value which typically ranges between -1 and 1. When using a controller with analog sticks, a new event will be triggered for each change in value, from 0 to 0.1, then to 0.2, etc. Desktop users will output whole numbers: -1, 0, 1, etc.
+Axis events have a **float** value which typically ranges between -1 and 1. When using a controller with analog sticks, a new event will be triggered for each change in value, from 0 to 0.1, then to 0.2, etc. Desktop users usually output -1, 0, or 1. When a player holds two movement keys at once, such as W and D, the values can be fractions instead.
 
 ### InputMoveHorizontal
 A and D on Desktop, typically the left stick/pad moving left and right on controllers.
