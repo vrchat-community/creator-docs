@@ -119,7 +119,7 @@ This method gets all the players in the instance who own a certain product.
 Opens a the world store page of the current world, if it has one.
 
 ### Store.OpenGroupPage
-Opens a group's **Group Info** page in VRChat's main menu.
+Opens a group's **Group Info** page in VRChat's main menu. You can use this method in any world, even if you aren't a Creator Economy seller.
 
 **Input**
 - `string`: ID of a group (i.e. `grp_00000000-0000-0000-0000-000000000000`)
@@ -206,6 +206,8 @@ This event is triggered once a player's purchase has been loaded and confirmed. 
 - when any new players join the instance, and
 - when any player in the instance purchases one of the world's products.
 
+Like [OnPlayerJoined](/worlds/udon/graph/event-nodes#onplayerjoined), this event triggers for every player in the instance, not only for the local player. Check the `VRCPlayerApi` output to find out who made the purchase.
+
 **Output**
 - `IProduct`: The product that has been purchased.
 - `VRCPlayerApi`: The player who has purchased the product.
@@ -226,6 +228,8 @@ This event is triggered once a player's purchase has been loaded and confirmed. 
 - When joining the instance, both for the local player and any other players
 - When any new players join the instance
 - When any player in the instance purchases one of the world's products
+
+Like [OnPlayerJoined](/worlds/udon/graph/event-nodes#onplayerjoined), this event triggers for every player in the instance, not only for the local player. Check the `VRCPlayerApi` output to find out who made the purchase.
 
 **Output**
 - `IProduct`: The product that has been purchased.

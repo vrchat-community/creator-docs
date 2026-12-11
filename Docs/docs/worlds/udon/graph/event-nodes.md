@@ -168,8 +168,6 @@ Fired when the local player respawns by clicking "Respawn" in their menu.
 ### OnPersistenceUsageUpdated
 `Event_OnPersistenceUsageUpdated`
 
-Outputs: `player` - `VRC.SDKBase.VRCPlayerApi`
-
 Fired when a player has their persistence usage updated.
 
 ### OnPlayerDataStorageExceeded
