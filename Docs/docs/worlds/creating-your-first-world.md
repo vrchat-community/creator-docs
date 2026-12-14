@@ -72,6 +72,7 @@ Click  `VRChat SDK > Show Control Panel`. Before you can upload your world, you 
 
 - Name - The name of your world, as shown to everyone.
 - Description - This will be displayed on the 'World Details' page in VRChat and on the website.
+- AI Usage - Whether you used generative AI to make your world. You must choose at least one option before uploading. Learn more in [AI Usage Disclosure](/worlds/ai-usage-disclosure).
 - Maximum Capacity - The maximum amount of players allowed in your world.
   - If an instance has reached its player capacity, new players cannot join.
   - The instance creator, world creator, or group owner can always join, even if it would exceed the player capacity. (Unless they do not have permission to enter/see that instance)
