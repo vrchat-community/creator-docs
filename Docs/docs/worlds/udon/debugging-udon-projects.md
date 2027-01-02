@@ -59,8 +59,8 @@ You can use a batch file to launch VRChat with special options. A batch file is 
 If you use the Steam version of VRChat, you enable debugging by changing VRChat's launch options. 
 
 1. In your Steam Library, right-click on the VRChat entry and choose 'Properties'.
-2. In the 'General' tab, press the 'Set Launch Options' button.
-3. In the field that appears, you can enter the VRChat-specific flags you want always enabled, like `--enable-debug-gui --enable-udon-debug-logging` to always have the Debug GUI and Udon Debugging enabled.
+2. In the 'General' tab, find the ['Launch Options'](https://steamvaults.org/blog/steam-game-launch-options-not-universal#open-launch-options) text box.
+3. In this box, you can enter the VRChat-specific flags you want always enabled, like `--enable-debug-gui --enable-udon-debug-logging` to always have the Debug GUI and Udon Debugging enabled.
 
 :::note Debugging reduces performance
 
